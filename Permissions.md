@@ -6,16 +6,20 @@ These are exact same as what you see on plugin page at Spigot website but with a
 ##OP-only
 ###headmanager.hmreload
 Reloads plugin.
-Command: /hmreload
+Usable command: /hmreload
+
+
 ###headmanager.hmResetNumbering
 Reset all numbering to 0
-Command: /hmresetnumbering
+Usable command: /hmresetnumbering
+
 ###headmanager.hmRefreshCache
 Refreshes cache. Add new player's data in skinCache.yml
-Command: /hmrefreshcache
+Usable command: /hmrefreshcache
+
 ###headmanager.hmResetCache
 Hard resets cache. It will delete skinCache.yml and creates new one. 
-Command: /hmresetcache
+Usable command: /hmresetcache
 
 ***
 
