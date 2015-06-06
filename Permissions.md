@@ -5,7 +5,7 @@ These are exact same as what you see on plugin page at Spigot website but with a
 
 ##OP-only
 ###headmanager.hmreload
-Reloads plugin.
+Reloads plugin.<br>
 Usable command: /hmreload
 
 
