@@ -1,5 +1,5 @@
-#Permissions & Commands & Usages
-These are exact same as what you see on plugin page at Spigot website but with a bit more info.
+#Permissions
+These are exact same as what you see on plugin page at Spigot website but with a bit more info with commands and usages.
 
 ***
 
