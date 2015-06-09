@@ -1,8 +1,8 @@
 #Commands
 ##/headshop
-Description: Opens head GUI Shop's front page<br>
-Alias: /headgui<br>
-Permission: headmanager.headshop<br>
+**Description**: Opens head GUI Shop's front page<br>
+**Alias**: /headgui<br>
+**Permission**: headmanager.headshop<br>
 
 ##/buyhead
 Description: Opens head GUI Shop's purchase page<br>
