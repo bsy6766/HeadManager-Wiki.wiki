@@ -1,10 +1,20 @@
 #Commands
 ##/headshop
-description: Opens head GUI Shop's front page<br>
+Description: Opens head GUI Shop's front page<br>
+Alias: /headgui<br>
+Permission: headmanager.headshop<br>
 
-##/buyhead:
-description: buy head by command
-    sellhead:
+##/buyhead
+Description: Opens head GUI Shop's purchase page<br>
+Permission: headmanager.buyhead<br>
+
+##/buyhead [head name] [amount]
+Description: Purchase head(s) via command. [head name] must match the heads that are available in shop. [amount] must be a number greater than 0.<br>
+Example usage: /buyhead Computer 2<br>
+Example result: Purchase 2 Computer heads.<br>
+Permission: headmanager.buyheadcommand<br>
+
+sellhead:
         description: sell head on your hand by command
     hmreload:
         description: reload config
