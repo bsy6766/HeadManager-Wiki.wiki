@@ -19,25 +19,25 @@
 **Permission**: headmanager.sellhead<br>    
 
 ##/sellhead [amount]
-**Description**: Return/Sell head(s) that player are holding it on hand via command. [amount] muse be an integer number greater than 0. 
+**Description**: Return/Sell head(s) that player are holding it on hand via command. [amount] muse be an integer number greater than 0.<br>
 **Example usage**: /sellhead 3<br>
-**Example result**: Return/Sell 3 heads that player is holding it on hand.
+**Example result**: Return/Sell 3 heads that player is holding it on hand.<br>
 
 ##/hmreload:
-**Description**: Reload HeadManager plugin. 
-**Permission**: headmanager.hmreload (**OP-only**)
+**Description**: Reload HeadManager plugin. <br>
+**Permission**: headmanager.hmreload (**OP-only**)<br>
     
 ##/hmrestore:
-**Description**: Restore heads that are corrupted by Multi-inv plugin.
-**Permission**: headmanager.hmrestore
-**Related plugin**: Multiverse, Multi-Inv
+**Description**: Restore heads that are corrupted by Multi-inv plugin.<br>
+**Permission**: headmanager.hmrestore<br>
+**Related plugin**: Multiverse, Multi-Inv<br>
 
 ##/hmrename:
-**Description**: Rename the head(s) that player are holding it on hand.
-**Permission**: headmanager.hmrename
+**Description**: Rename the head(s) that player are holding it on hand.<br>
+**Permission**: headmanager.hmrename<br>
 
 ##/hmimgtohead:
-**Description**: Create 
+**Description**: Create <br>
     hmNumbering:
         description: print current numbering
     hmResetNumbering:
