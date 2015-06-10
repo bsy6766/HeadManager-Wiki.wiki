@@ -94,12 +94,11 @@ return_shop_icon_index: 23<br>
 **Option**: Name Change<br>
 purchase_page_name: "Purchase Shop"<br>
 
-####(2) Tab Icons
+####(2) Heads Tab Icons
 **Type**: Browsing item<br>
 **Option**: Name Change, Position Change<br>
 Icon name will be made as 'tab_name' + 'postfix'.
 Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", which is "Food Heads" by default setting.<br>
-tab_name:<br>
     postfix: "Heads"<br>
     Food: "Food"<br>
     Device: "Device"<br>
@@ -118,3 +117,32 @@ tab_name:<br>
     OfflinePlayer: "Players(OFFLINE/ALL)"<br>
     ViewAll: "View all %TOTALCOUNT"<br>
 Note: 'tab_name.ViewAll' node's %TOTALCOUNT format will be replaced with total number of heads available.<br>
+<br>
+Food_icon_index: 10<br>
+Devices_icon_index: 11<br>
+Misc_icon_index: 12<br>
+Alphabet_icon_index: 13<br>
+Interior_icon_index: 19<br>
+Color_icon_index: 20<br>
+Block_icon_index: 21<br>
+Mob_icon_index: 22<br>
+Game_icon_index: 28<br>
+Character_icon_index: 29<br>
+Pokemon_icon_index: 30<br>
+Easter_icon_index: 31<br>
+MHF_icon_index: 37<br>
+Online_Player_icon_index: 38<br>
+Offline_Player_icon_index: 39<br>
+
+####(3) View All Tab Icon
+**Type**: Browsing item<br>
+**Option**: Item Change, Color Change, Position Change<br>
+view_all_icon_material: BOOK<br>
+view_all_icon_color: WHITE<br>
+view_all_icon_position: 43<br>
+
+***
+
+## Tab Page
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_tab_page.png)<br>
+
