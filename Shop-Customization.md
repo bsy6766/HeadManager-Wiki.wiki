@@ -23,6 +23,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 ##Front page
 ![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_front_page.png)<br>
 **Command**: /headshop<br>
+
 (1) Front page GUI Name<br>
 **Type**: Name<br>
 **Option**: Name Change<br>
@@ -75,7 +76,13 @@ purchase_shop_icon_index: 21<br>
 (7) Return/Sell Page Button<br>
 **Type**: Browsing item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
+**Permission**: headmanager.sellhead<br>
 enable_return_shop_icon: true<br>
 return_shop_icon_material: PAPER<br>
 return_shop_icon_color: WHITE<br>
 return_shop_icon_index: 23<br>
+
+***
+
+##Purchase/Buy Page
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_purchase_page.png)
