@@ -23,14 +23,14 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 ##Front page
 ![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_front_page.png)<br>
 **Command**: /headshop<br>
+**Permission**: headmanager.headshop<br>
 
-(1) Front page GUI Name<br>
+####(1) Front page GUI Name<br>
 **Type**: Name<br>
 **Option**: Name Change<br>
-**Permission**: headmanager.headshop
 front_page_name: "Head Shop"<br>
 
-(2) Border Item<br>
+####(2) Border Item<br>
 **Type**: Border item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 enable_border: true<br>
@@ -39,7 +39,7 @@ border_icon_color: BLACK<br>
 border_icon_indices: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 17, 18, 26, 27, 35, 36, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53<br>
 Note: These are default value for border line
 
-(3) Filler Item<br>
+####(3) Filler Item<br>
 **Type**: Filler item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 enable_filler: true<br>
@@ -48,7 +48,7 @@ filler_icon_color: GRAY<br>
 filler_icon_indices: 54<br>
 Note: 54 means to fill all slots in inventory. If you want to empty, simply set to -1.
 
-(4) Close Button<br>
+####(4) Close Button<br>
 **Type**: Browsing item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 enable_close_button: true<br>
@@ -56,7 +56,7 @@ close_button_icon_material: STAINED_GLASS_PANE<br>
 close_button_icon_color: RED<br>
 close_button_icon_index: 8<br>
 
-(5) Version Button<br>
+####(5) Version Button<br>
 **Type**: Browsing item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 enable_version_button: true<br>
@@ -64,7 +64,7 @@ version_button_icon_material: STAINED_GLASS_PANE<br>
 version_button_icon_color: LIGHT_BLUE<br>
 version_button_icon_index: 53<br>
 
-(6) Purchase/Buy Page Button<br>
+####(6) Purchase/Buy Page Button<br>
 **Type**: Browsing item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 **Permission**: headmanager.buyhead<br>
@@ -73,7 +73,7 @@ purchase_shop_icon_material: EMERALD<br>
 purchase_shop_icon_color: WHITE<br>
 purchase_shop_icon_index: 21<br>
 
-(7) Return/Sell Page Button<br>
+####(7) Return/Sell Page Button<br>
 **Type**: Browsing item<br>
 **Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 **Permission**: headmanager.sellhead<br>
@@ -85,4 +85,36 @@ return_shop_icon_index: 23<br>
 ***
 
 ##Purchase/Buy Page
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_purchase_page.png)
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_purchase_page.png)<br>
+**Command**: /buyhead<br>
+**Permission**: headmanager.buyhead<br>
+
+####(1) Purchase/Buy Page GUI Name<br>
+**Type**: Name<br>
+**Option**: Name Change<br>
+purchase_page_name: "Purchase Shop"<br>
+
+####(2) Tab Icons
+**Type**: Browsing item<br>
+**Option**: Name Change, Position Change<br>
+Icon name will be made as 'tab_name' + 'postfix'.
+Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", which is "Food Heads" by default setting.<br>
+tab_name:<br>
+    postfix: "Heads"<br>
+    Food: "Food"<br>
+    Device: "Device"<br>
+    Misc: "Misc"<br>
+    Alphabet: "Alphabet"<br>
+    Interior: "Interior"<br>
+    Color: "Color"<br>
+    Block: "Block"<br>
+    Mob: "Mobs"<br>
+    Game: "Game"<br>
+    Character: "Chracter"<br>
+    Pokemon: "Pokemon"<br>
+    Easter: "Easter"<br>
+    MHF: "MHF"<br>
+    OnlinePlayer: "Players(ONLINE)"<br>
+    OfflinePlayer: "Players(OFFLINE/ALL)"<br>
+    ViewAll: "View all %TOTALCOUNT"<br>
+Note: 'tab_name.ViewAll' node's %TOTALCOUNT format will be replaced with total number of heads available.<br>
