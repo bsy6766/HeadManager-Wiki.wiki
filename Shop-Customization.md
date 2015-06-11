@@ -1,4 +1,8 @@
 #Shop Customization
+<br>
+##Warning
+**Setting shop customization wrong can cause unexpected bug, lose of item, unorganized shop, etc. Make sure you test it out before you apply to your sever**
+<br>
 ##Minecraft Inventory Position Number
 Number starts from **0** and increases from **left to right** and **top to bottom**. <br>
 ![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_inventory_indices.png)<br>
@@ -6,9 +10,6 @@ There will be options to change position number for some items. <br>
 Node name that ends with '_index' will have only **one** position number and name that ends with '_indices' can have multiple numbers divided by **comma and one space character**.<br>
 To use all number from 0 to 53(fill all), simply use '54' instead of listing all 54 numbers.<br>
 To empty, simply use '-1'. <br>
-
-##Warning
-**Setting shop customization wrong can cause unexpected bug, lose of item, unorganized shop, etc. Make sure you test it out before you apply to your sever**
 
 ##GUI Inventory Creation Order
 Empty GUI inventory -> Fill filler items -> Fill border items -> Add content items -> Add browsing items
