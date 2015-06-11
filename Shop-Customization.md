@@ -7,6 +7,9 @@ Node name that ends with '_index' will have only **one** position number and nam
 To use all number from 0 to 53(fill all), simply use '54' instead of listing all 54 numbers.<br>
 To empty, simply use '-1'. <br>
 
+##Warning
+**Setting shop customization wrong can cause unexpected bug, lose of item, unorganized shop, etc. Make sure you test it out before you apply to your sever**
+
 ##GUI Inventory Creation Order
 Empty GUI inventory -> Fill filler items -> Fill border items -> Add content items -> Add browsing items
 
@@ -27,12 +30,14 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(1) Front page GUI Name<br>
 **Type**: Name<br>
+**Usage**: Decoration<br>
 **Available Option**: Name Change<br>
 `front_page_name: "Head Shop"`<br>
 `(Name can't be more than 32 characters)`
 
 ####(2) Border Item<br>
 **Type**: Border item<br>
+**Usage**: Decoration<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 `enable_border: true`<br>
 `border_icon_material: STAINED_GLASS_PANE`<br>
@@ -42,6 +47,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(3) Filler Item<br>
 **Type**: Filler item<br>
+**Usage**: Decoration<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 `enable_filler: true`<br>
 `filler_icon_material: STAINED_GLASS_PANE`<br>
@@ -51,6 +57,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(4) Close Button<br>
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 `enable_close_button: true`<br>
 `close_button_icon_material: STAINED_GLASS_PANE`<br>
@@ -59,6 +66,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(5) Version Button<br>
 **Type**: Browsing item<br>
+**Usage**: Decoration<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 `enable_version_button: true`<br>
 `version_button_icon_material: STAINED_GLASS_PANE`<br>
@@ -67,6 +75,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(6) Purchase/Buy Page Button<br>
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 **Permission**: headmanager.buyhead<br>
 `enable_purchase_shop_icon: true`<br>
@@ -76,6 +85,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(7) Return/Sell Page Button<br>
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 **Permission**: headmanager.sellhead<br>
 `enable_return_shop_icon: true`<br>
@@ -94,12 +104,14 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 
 ####(1) Purchase/Buy Page GUI Name<br>
 **Type**: Name<br>
+**Usage**: Decoration<br>
 **Available Option**: Name Change<br>
 `purchase_page_name: "Purchase Shop"`<br>
 `(Name can't be more than 32 characters)`
 
 ####(2) Heads Tab Icons
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Name Change, Position Change<br>
 Icon name will be made as 'tab_name' + 'postfix'.<br>
 Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", which is "Food Heads" by default setting.<br>
@@ -169,6 +181,7 @@ Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", wh
 
 ####(3) View All Tab Icon
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Item Change, Color Change, Position Change, Name Change(See #2)<br>
 `view_all_icon_material: BOOK`<br>
 `view_all_icon_color: WHITE`<br>
@@ -184,12 +197,14 @@ Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", wh
 
 ####(1) Tab Page GUI Name<br>
 **Type**: Name<br>
+**Usage**: Decoration<br>
 **Available Option**: Name Change<br>
 `tab_page_name: "%TABNAME Tab"`<br>
 `(%TABNAME format will be replaced with tab names in #2. For "View All" tab, format "%TOTALCOUNT" will be ignored)`<br>
 
-####(2) Content Poistion
+####(2) Content Position
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Position Change<br>
 `content_indices: Inner`<br>
 `(content_indices: All) #Preset option`<br>
@@ -201,6 +216,7 @@ All, as an option, will fill heads including border boundary, excluding last lin
 
 ####(3, 4, 5) Browsing Button
 **Type**: Browsing item<br>
+**Usage**: Functional<br>
 **Available Option**: Name Change, Position Change<br>
 ##### Position Change
 `to_menu_index: 49`<br>
@@ -217,5 +233,46 @@ All, as an option, will fill heads including border boundary, excluding last lin
 
 ***
 
-## Tab Page 2
-#### This screenshot is optional 
+## Tab Page
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_return_page.png)<br>
+**Command**: /sellhead<br>
+**Permission**: headmanager.sellhead<br>
+
+#### (1) Return Page GUI Name
+**Type**: Name<br>
+**Usage**: Decoration<br>
+**Available Option**: Name Change<br>
+`return_page_name: "Return Shop"`<br>
+
+#### (2) Holder Position
+**Type**: Browsing item<br>
+**Usage**: Functional<br>
+**Available Option**: Position Change<br>
+This position is where player place their heads to return or sell.<br>
+Plugin will use these number's to calculate price, return heads, and give back to players when they close return shop while placing the heads.<br>
+Make sure (3) and (4) button's position isn't included in these numbers.<br>
+`return_shop_head_holder_indices: 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43`<br>
+
+####(3) Update Price Button
+**Type**: Functional item<br>
+**Usage**: Functional<br>
+**Available Option**: Item Change, Color Change, Position Change, Name Change<br>
+`return_shop_update_icon_material: PAPER`<br>
+`return_shop_update_icon_color: WHITE`<br>
+`return_shop_update_icon_index: 49`<br>
+`update_price_iconName: "Update price"`<br>
+`(Above option is the name that shows on item when players calculated the price)'<br>
+`update_price_required_iconName: "Update price(REQUIRED)"`<br>
+`(Above option is the name that shows on item when players are required to calculate the price before they return heads'<br>
+
+####(4) Confirm Transaction Button
+**Type**: Functional item<br>
+**Usage**: Functional<br>
+**Available Option**: Item Change, Color Change, Position Change, Name Change<br>
+`return_shop_transaction_icon_material: EMERALD`<br>
+`return_shop_transaction_icon_color: WHITE`<br>
+`return_shop_transaction_icon_index: 51`<br>
+`confirmed_transaction_iconName: "Confirm transaction $%TOTALCOST"`<br>
+`(Above option is the name that shows on item when players are ready to confirm transaction)'<br>
+`unconfirmed_transaction_iconName: "<- Update price first"`<br>
+`(Above option is the name that shows on item when players are required to calculate the price)'<br>
