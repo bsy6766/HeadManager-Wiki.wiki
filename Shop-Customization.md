@@ -169,7 +169,7 @@ Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", wh
 
 ####(3) View All Tab Icon
 **Type**: Browsing item<br>
-**Available Option**: Item Change, Color Change, Position Change<br>
+**Available Option**: Item Change, Color Change, Position Change, Name Change(See #2)<br>
 `view_all_icon_material: BOOK`<br>
 `view_all_icon_color: WHITE`<br>
 `view_all_icon_position: 43`<br>
@@ -177,4 +177,45 @@ Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", wh
 ***
 
 ## Tab Page
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_tab_page.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_tab_page_3.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_tab_page_4.png)<br>
+**Command**: N/A<br>
+**Permission**: N/A<br>
+
+####(1) Tab Page GUI Name<br>
+**Type**: Name<br>
+**Available Option**: Name Change<br>
+`tab_page_name: "%TABNAME Tab"`<br>
+`(%TABNAME format will be replaced with tab names in #2. For "View All" tab, format "%TOTALCOUNT" will be ignored)`<br>
+
+####(2) Content Poistion
+**Type**: Browsing item<br>
+**Available Option**: Position Change<br>
+`content_indices: Inner`<br>
+`(content_indices: All) #Preset option`<br>
+`(content_indices: 10, 12, 14, 16) #Position number option. Can be one or more.`<br>
+##### Presets
+There are 2 presets for content_indices.<br>
+Inner, as default, will fill heads inside the border boundary excluding last line of GUI inventory.(As you see on screenshot above)<br>
+All, as an option, will fill heads including border boundary, excluding last line of GUI inventory.(As you see on second screenshot above)<br>
+
+####(3, 4, 5) Browsing Button
+**Type**: Browsing item<br>
+**Available Option**: Name Change, Position Change<br>
+##### Position Change
+`to_menu_index: 49`<br>
+`to_first_page_index: 45`<br>
+`to_prev_page_index: 46`<br>
+`to_next_page_index: 52`<br>
+`to_last_page_index: 53`<br>
+##### Name Change
+`to_menu_iconName: "To Menu"`<br>
+`to_first_page_iconName: "To First Page"`<br>
+`to_last_page_iconName: "To Last Page"`<br>
+`to_next_page_iconName: "To Next Page"`<br>
+`to_prev_page_iconName: "To Prev Page"`<br>
+
+***
+
+## Tab Page 2
+#### This screenshot is optional 
