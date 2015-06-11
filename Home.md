@@ -1,6 +1,6 @@
-Welcome to the HeadManager Wiki Github repo!
+#Welcome to the HeadManager Wiki Github repo!
 
-Wiki's latest version: 1.4.6
+###Wiki's latest version: **1.4.6**
 
 To see installation details, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/Install-Instruction).
 
