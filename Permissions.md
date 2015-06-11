@@ -8,18 +8,21 @@ These are exact same as what you see on plugin page at Spigot website but with a
 Reloads plugin.<br>
 Usable command: /hmreload
 
-
 ###headmanager.hmResetNumbering
 Reset all numbering to 0.<br>
 Usable command: /hmresetnumbering
 
+###headmanager.hmInitCache
+Give Op permission to initialize Cache.<br>
+Usable command: /hminitcache (see command page for detail usage)
+
 ###headmanager.hmRefreshCache
-Refreshes cache. Add new player's data in skinCache.yml<br>
-Usable command: /hmrefreshcache
+Give Op permission to refresh Cache.<br>
+Usable command: /hmrefreshcache (see command page for detail usage)
 
 ###headmanager.hmResetCache
-Hard resets cache. It will delete skinCache.yml and creates new one. <br>
-Usable command: /hmresetcache
+Give Op permission to reset Cache as default values(including MHF head caches) <br>
+Usable command: /hmresetcache (see command page for detail usage)
 
 ***
 
