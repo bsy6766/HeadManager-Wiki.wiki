@@ -36,3 +36,9 @@ Mojang's session server had really low usage rate for profile data. When you or 
 
 ##I'd waited for 60 seconds but still not showing head skins. What's going on?
 Your plugins are keep trying to request same players' profile data over and over.
+
+##How does your heads in GUI shop is safe from skin change?
+All heads in gui shop, excluding players if not cached, are cached in plugin file. It has unique UUID and reliable texture data to be safe from skin change. This works same with player heads if you use cache. 
+
+##Where can I generate heads!?
+Visit [here](http://heads.freshcoal.com/) to generate heads. (Awesome site for head lovers!)
