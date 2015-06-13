@@ -46,4 +46,11 @@ Crafting chest will have chance to drop chest head. <br>
 ###Enchantments bonus on drop
 All enchantments that affects killing and breaking have bonus to droprate. You can see the amount of bonuse for each enchantments and droprate equation in droprate.yml. <br>
 
-###
+##Numbering
+If you enable numbering, plugin will count the number of heads dropped through out the world. <br>
+The number will be added in either name of head or lore. You can change this in config.yml.<br>
+
+##Present Box
+Sometimes, breaking sold blocks will drop MHF_present heads. Player will be able to right click the present head box and open it for a little treat or gift from server.<br>
+You can set this feature in droprate.yml.<br>
+
