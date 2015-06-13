@@ -209,7 +209,6 @@ Here's is example setting. <br>
 **Available Option**: Position Change<br>
 This position is where player place their heads to return or sell.<br>
 Plugin will use these number's to calculate price, return heads, and give back to players when they close return shop while placing the heads.<br>
-Make sure (3) and (4) button's position isn't included in these numbers.<br>
 `return_shop_head_holder_indices: 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43`<br>
 
 ####(3) Update Price Button
@@ -219,10 +218,8 @@ Make sure (3) and (4) button's position isn't included in these numbers.<br>
 `return_shop_update_icon_material: PAPER`<br>
 `return_shop_update_icon_color: WHITE`<br>
 `return_shop_update_icon_index: 49`<br>
-`update_price_iconName: "Update price"`<br>
-`(Above option is the name that shows on item when players calculated the price)'<br>
-`update_price_required_iconName: "Update price(REQUIRED)"`<br>
-`(Above option is the name that shows on item when players are required to calculate the price before they return heads'<br>
+`return_shop_update_icon_name: "Update Price"`<br>
+`return_shop_update_required_icon_name: "Update Price(REQUIRED)"`<br>
 
 ####(4) Confirm Transaction Button
 **Type**: Functional item<br>
@@ -231,7 +228,6 @@ Make sure (3) and (4) button's position isn't included in these numbers.<br>
 `return_shop_transaction_icon_material: EMERALD`<br>
 `return_shop_transaction_icon_color: WHITE`<br>
 `return_shop_transaction_icon_index: 51`<br>
-`confirmed_transaction_iconName: "Confirm transaction $%TOTALCOST"`<br>
-`(Above option is the name that shows on item when players are ready to confirm transaction)'<br>
-`unconfirmed_transaction_iconName: "<- Update price first"`<br>
-`(Above option is the name that shows on item when players are required to calculate the price)'<br>
+`return_shop_transaction_icon_name: "Confirm transaction $%TOTALCOST"`<br>
+`return_shop_transaction_required_icon_name: "<- Update price first"`<br>
+`%TOTALCOST will be replaced with total cost of selling head`<br>
