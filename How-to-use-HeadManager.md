@@ -54,3 +54,5 @@ The number will be added in either name of head or lore. You can change this in 
 Sometimes, breaking sold blocks will drop MHF_present heads. Player will be able to right click the present head box and open it for a little treat or gift from server.<br>
 You can set this feature in droprate.yml.<br>
 
+##Banking
+You can set single account as a banker. If you use bank feature, banker will receive money from players when they purchase heads and pay back to players when they returns it. Banker must be valid player in server to make it work. If you set wrong player name, I don't know what will happen. it depends on what economy plugin you use. For Essentials, it will create new player data with wrong name and stack money in that player.<br>
