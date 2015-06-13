@@ -1,6 +1,8 @@
 #Caching
 ##Related Commands
 **/hmInitCache, /hmResetCache, /hmRefreshCache**<br>
+##Related setting in config.yml
+**use_skin_cache**
 
 ***
 ##How to initialize Cache
