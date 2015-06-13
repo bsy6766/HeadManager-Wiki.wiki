@@ -2,14 +2,25 @@
 
 ###Wiki's latest version: **1.4.6**
 
-To see installation details, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/Install-Instruction).
+I recommend you to read through all pages below. <br>
 
-To see configuration details, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/Configurations(yml)).
+####Installation Guide
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Install-Instruction).
 
-To see permission details, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/Permissions).
+####Configuration
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Configurations(yml)).
 
-To see command details, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/Commands).
+####Permissions
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Permissions).
 
-To see tutorial for this plugin, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/How-to-use-HeadManager).
+####Commands
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Commands).
 
-To see shop customization for this plugin, go [here](https://github.com/bsy6766/HeadManager-Wiki/wiki/Shop-Customization)
+####How to use HeadManager
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/How-to-use-HeadManager).
+
+####Shop customization
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Shop-Customization)
+
+####About caching
+[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Caching)
