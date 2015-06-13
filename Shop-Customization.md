@@ -1,5 +1,4 @@
 #Shop Customization
-<br>
 ##Warning
 **Setting shop customization wrong can cause unexpected bug, lose of item, unorganized shop, etc. Make sure you test it out before you apply to your sever. Post a comment [here](http://www.spigotmc.org/threads/head-manager-paid.51861/) if anything is unclear.**
 <br>
