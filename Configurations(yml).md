@@ -9,3 +9,5 @@
 #[numbering.yml](https://github.com/bsy6766/HeadManager-Wiki/blob/master/numbering.yml)
 
 #[headName.yml](https://github.com/bsy6766/HeadManager-Wiki/blob/master/headName.yml)
+
+#[skinCache.yml](https://github.com/bsy6766/HeadManager-Wiki/blob/master/skinCache.yml)
