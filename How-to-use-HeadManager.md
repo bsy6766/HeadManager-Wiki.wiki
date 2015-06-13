@@ -1,20 +1,38 @@
 #How to use HeadManager
+Before you read this tutorial, I highly recommend you to read all other wiki pages first, especially commands and permissions. <br>
+Basically commands are basically all what you can do with this plugin. <br>
+Since commands are pretty much straight forward(explained with example usage on command page), I'm not going to go over those again.<br>
+In this page, I'll focus on what you can do with this plugin and explain features<br>
 
-## Using GUI Shop
-To open a GUI Shop, simply use `/headshop` or `/headgui` command.<br>
-To use this command, you will need to add `headmanager.headshop` permission.<br>
-This will open the front page of GUI shop. <br>
-From here, you can either click Purchase Shop(Emerald by default) to open purchase heads, Return Shop(Paper be default) to return heads, or close button(Red Stained Glass Pane by default) to close GUI Shop.<br>
-Don't forget to check permission for these as well. I recommend you read permission and commands page first.<br>
-<br>
+##How to open GUI shop
+Simply type **/headshop** or **/headgui**.<br>
 
-## Purchase page
-From here, you will see, by default, several head items and one book item. <br>
-Also there will be close button and version button like the front page you just saw.<br>
-Each head items represent category for heads. Apple head represent for Food type heads. <br>
-By simply clicking Apple head, you can move to specific tab page and browse heads to purchase.<br>
-You will see which head represent which category by hovering mouse over each head and their name will tell you. <br>
-For OnlinePlayer head item and Offline/All head item will have different amount of heads, depends on your server. <br>
-OnlinePlayer head category will have players head who are currently online at the moment you are viewing GUI shop.<br>
-OfflinePlayer/All head category will have all players who visited your server at least once. If you don't use caching, it will have some bad heads that don't show their skins due to name change service or outdated/corrupted data. <br>
-All head items in this page are able to enable or disable in shop.yml
+##How to open Purchase/Buy shop page or Return/Sell shop page
+From the front page, click Emerald(default) to open Purchase shop, Paper(default) to open Return shop.<br>
+Or, type **/buyhead** or **/sellhead** to open it via command.<br>
+These actions requires `headmanager.buyhead` or `headmanager.sellhead` permission.<br>
+
+##How to browse head from Purchase page
+Click head item that you want to browse. <br>
+Or click book item to browse all heads that are available in GUI shop.<br>
+
+##How to browse heads from specific tab(Food, device, etc) pages
+At the bottom line of top inventory, you will see several gray head items with black arrow marked. <br>
+With those buttons, you can browse through pages for that tab. <br>
+To purchase heads, click it. <br>
+
+##How to return/sell head
+On return shop page, you will see two button. Paper, by default, is updating price button and the emerald, by default as well, is transaction button.<br>
+And by default again, you will see black stained glass pane on border and red stained glass pane on top right corner as closing button like other pages you saw before.<br>
+You will notice that inner side doesn't have any items in it. That area is where you place your heads to sell.<br>
+Some heads can be disabled to be sold, so make sure you enable to sell if you want(beware of gold farming though!).<br>
+After you finishing placing heads to sell, click paper item to calculate total cost to get refund. <br>
+You will see the price on emerald item. <br>
+If you are ready to sell, click emerald to confirm.<br>
+
+##Dropping head
+HeadManager manages head drops in your server. Getting a head from killing a living entity, breaking blocks like pumpkin, crafting chests, and more...how awesome is that?<br>
+To manage head drops, you can change droprate or completely disable it on droprate.yml.<br>
+###How to obtain heads
+For mobs like zombie, skeleton, 
+###Enchantments
