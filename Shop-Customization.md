@@ -15,16 +15,16 @@ To empty, simply use '-1'. <br>
 Empty GUI inventory -> Fill filler items -> Fill border items -> Add Close button -> Add Version button -> Add contents(heads) -> Add browsing buttons
 
 ##Item Material
-You can find item material name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
+You can find item material name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).<br>
 Some items means as block. For instance, CARROT means a carrot that is planted on the ground, which can not be exist as item, while CARROT_ITEM means a carrot as an item in your inventory.<br>
 If the name isn't set correctly, it will spam error message so be careful on that!<Br>
 
 ##Item Color
-You can find item color name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)<br>
+You can find item color name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html).<br>
 
 ##Inventory Names
 Inventory name can not be more than 32 characters.<br>
-For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml. 
+For tab pages, %TABNAME will be replaced with 'tabName.icon_name' node in shop.yml. 
 
 ##Front page
 ![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_front_page.png)<br>
@@ -41,60 +41,69 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 ####(2) Border Item<br>
 **Type**: Border item<br>
 **Usage**: Decoration<br>
-**Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
+**Available Option**: Enable/Disable, Item Change, Color Change, Position Change, Name Change<br>
 `border_icon_enable: true`<br>
 `border_icon_material: STAINED_GLASS_PANE`<br>
 `border_icon_color: BLACK`<br>
 `border_icon_indices: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 17, 18, 26, 27, 35, 36, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53`<br>
 `(These are default value for border line)`
+`border_icon_name: " "`<br>
+`icon name can not be empty(""). Bukkit doesn't allow to do that.`<br>
+`Setting empty will be same as single space character(" ")`<br>
 
 ####(3) Filler Item<br>
 **Type**: Filler item<br>
 **Usage**: Decoration<br>
-**Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
-`enable_filler: true`<br>
+**Available Option**: Enable/Disable, Item Change, Color Change, Position Change, Name Change<br>
+`filler_icon_enable: true`<br>
 `filler_icon_material: STAINED_GLASS_PANE`<br>
 `filler_icon_color: GRAY`<br>
 `filler_icon_indices: 54`<br>
 `(54 means to fill all slots in inventory. If you want to empty, simply set to -1)`
+`filler_icon_name: " "`<br>
 
 ####(4) Close Button<br>
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
-**Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
-`enable_close_button: true`<br>
+**Available Option**: Enable/Disable, Item Change, Color Change, Position Change, Name Change<br>
+`close_button_icon_enable: true`<br>
 `close_button_icon_material: STAINED_GLASS_PANE`<br>
 `close_button_icon_color: RED`<br>
 `close_button_icon_index: 8`<br>
+`close_button_icon_name: "Close Shop"`<br>
 
 ####(5) Version Button<br>
 **Type**: Browsing item<br>
 **Usage**: Decoration<br>
-**Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
-`enable_version_button: true`<br>
+**Available Option**: Enable/Disable, Item Change, Color Change, Position Change, Name Change<br>
+`version_button_icon_enable: true`<br>
 `version_button_icon_material: STAINED_GLASS_PANE`<br>
 `version_button_icon_color: LIGHT_BLUE`<br>
 `version_button_icon_index: 53`<br>
+`version_button_icon_name: "v%VERSION"`
+`%VERSION will be replaced with current version of plugin`<br>
 
 ####(6) Purchase/Buy Page Button<br>
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
 **Permission**: headmanager.buyhead<br>
-`enable_purchase_shop_icon: true`<br>
+`purchase_shop_icon_enable: true`<br>
 `purchase_shop_icon_material: EMERALD`<br>
 `purchase_shop_icon_color: WHITE`<br>
 `purchase_shop_icon_index: 21`<br>
+`purchase_shop_icon_name: "Purchase/Buy Heads"`<br>
 
 ####(7) Return/Sell Page Button<br>
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
-**Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
+**Available Option**: Enable/Disable, Item Change, Color Change, Position Change, Name Change<br>
 **Permission**: headmanager.sellhead<br>
-`enable_return_shop_icon: true`<br>
+`return_shop_icon_enable: true`<br>
 `return_shop_icon_material: PAPER`<br>
 `return_shop_icon_color: WHITE`<br>
 `return_shop_icon_index: 23`<br>
+`return_shop_icon_name: "Return/Sell Heads"`<br>
 
 #####Border, Filler, Close Button, Version Button will be applied through all pages in GUI shop
 
@@ -116,79 +125,32 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
 **Available Option**: Name Change, Position Change<br>
-Icon name will be made as 'tab_name' + 'postfix'.<br>
-Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", which is "Food Heads" by default setting.<br>
-##### Name Change
-`tab_name:`<br>
-`　　　postfix: "Heads"`<br>
-`　　　Food: "Food"`<br>
-`　　　Device: "Device"`<br>
-`　　　Misc: "Misc"`<br>
-`　　　Alphabet: "Alphabet"`<br>
-`　　　Interior: "Interior"`<br>
-`　　　Color: "Color"`<br>
-`　　　Block: "Block"`<br>
-`　　　Mob: "Mobs"`<br>
-`　　　Game: "Game"`<br>
-`　　　Character: "Chracter"`<br>
-`　　　Pokemon: "Pokemon"`<br>
-`　　　Easter: "Easter"`<br>
-`　　　MHF: "MHF"`<br>
-`　　　OnlinePlayer: "Players(ONLINE)"`<br>
-`　　　OfflinePlayer: "Players(OFFLINE/ALL)"`<br>
-`　　　ViewAll: "View all %TOTALCOUNT"`<br>
-`('tab_name.ViewAll' node's %TOTALCOUNT format will be replaced with total number of heads available.)`<br>
+Setting for each tab node will have 5 child nodes(icon_index, icon_display, icon_enable, item_purchasable, icon_name).<br>
+Here's is example setting. <br>
+`Example:`<br>
+`　　　icon_index: 10`<br>
+`　　　icon_display: true`<br>
+`　　　icon_enable: true`<br>
+`　　　item_purchasable: true`<br>
+`　　　icon_name: "Example"`<br>
 <br>
-##### Position Change
-`Food_icon_index: 10`<br>
-`Devices_icon_index: 11`<br>
-`Misc_icon_index: 12`<br>
-`Alphabet_icon_index: 13`<br>
-`Interior_icon_index: 19`<br>
-`Color_icon_index: 20`<br>
-`Block_icon_index: 21`<br>
-`Mob_icon_index: 22`<br>
-`Game_icon_index: 28`<br>
-`Character_icon_index: 29`<br>
-`Pokemon_icon_index: 30`<br>
-`Easter_icon_index: 31`<br>
-`MHF_icon_index: 37`<br>
-`Online_Player_icon_index: 38`<br>
-`Offline_Player_icon_index: 39`<br>
-<br>
-##### Enable/Disable (Doesn't hide icon for current build)
-`purchase:`<br>
-`　　enable:`<br>
-`　　　　food: true`<br>
-`　　　　device: true`<br>
-`　　　　misc: true`<br>
-`　　　　alphabet: true`<br>
-`　　　　interior: true`<br>
-`　　　　color: true`<br>
-`　　　　block: true`<br>
-`　　　　mob: true`<br>
-`　　　　game: true`<br>
-`　　　　character: true`<br>
-`　　　　pokemon: true`<br>
-`　　　　easter: true`<br>
-`　　　　mhf: true`<br>
-`　　　　onlineplayer: true`<br>
-`　　　　offlineplayer: true`<br>
-`　　　　viewall: true`<br>
-`return:`<br>
-`　　enable:`<br>
-`　　　　custom: true`<br>
-`　　　　mhf: false`<br>
-`　　　　player: false`<br>
-<br>
+**icon_index**: Position of tab icon.<br>
+**icon_display**: Option to display icon on GUI shop. Set true to display, false to hide. This will affect nothing on purchasing heads.<br>
+**icon_enable**: Option for clicking icon. Setting true will let player click and move to specific tab page. Setting false will prevent player clicking icon and browse heads. <br>
+**item_purchasable**: Option for actually purchasing heads. Set true to let player purchase heads. Set false to prevent player purchasing heads. Setting false will remove bounded tab's heads in View All tab.<br>
 
 ####(3) View All Tab Icon
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
 **Available Option**: Item Change, Color Change, Position Change, Name Change(See #2)<br>
-`view_all_icon_material: BOOK`<br>
-`view_all_icon_color: WHITE`<br>
-`view_all_icon_position: 43`<br>
+`ViewAll_icon_material: BOOK`<br>
+`ViewAll_icon_color: WHITE`<br>
+`ViewAll:`<br>
+`　　　icon_index: 43`<br>
+`　　　icon_display: true`<br>
+`　　　icon_enable: true`<br>
+`　　　icon_name: "View All %TOTALCOUNT"`<br>
+`%TOTALCOUNT will be replaced with total number of heads available in shop.`<br>
 
 ***
 
@@ -209,24 +171,24 @@ Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", wh
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
 **Available Option**: Position Change<br>
-`content_indices: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44`<br>
+`content_indices: 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43`<br>
+`This is the position where head items will be placed in tab page.'<br>
 
 ####(3, 4, 5) Browsing Button
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
 **Available Option**: Name Change, Position Change<br>
-##### Position Change
-`to_menu_index: 49`<br>
-`to_first_page_index: 45`<br>
-`to_prev_page_index: 46`<br>
-`to_next_page_index: 52`<br>
-`to_last_page_index: 53`<br>
-##### Name Change
-`to_menu_iconName: "To Menu"`<br>
-`to_first_page_iconName: "To First Page"`<br>
-`to_last_page_iconName: "To Last Page"`<br>
-`to_next_page_iconName: "To Next Page"`<br>
-`to_prev_page_iconName: "To Prev Page"`<br>
+
+`to_menu_icon_index: 49`<br>
+`to_menu_icon_name: "To Menu"`<br>
+`to_first_page_icon_index: 45`<br>
+`to_first_page_icon_name: "To First Page"`<br>
+`to_prev_page_icon_index: 46`<br>
+`to_prev_page_icon_name: "To Previous Page"`<br>
+`to_next_page_icon_index: 52`<br>
+`to_next_page_icon_name: "To Next Page"`<br>
+`to_last_page_icon_index: 53`<br>
+`to_last_page_icon_name: "To Last Page"`<br>
 
 ***
 
