@@ -4,7 +4,7 @@
 <br>
 ##Minecraft Inventory Position Number
 Number starts from **0** and increases from **left to right** and **top to bottom**. <br>
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki-imgs/headmanager_inventory_indices.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki%20imgs/headmanager_inventory_indices.png)<br>
 There will be options to change position number for some items. <br>
 Node name that ends with '_index' will have only **one** position number and name that ends with '_indices' can have multiple numbers divided by **comma and one space character**.<br>
 To use all number from 0 to 53(fill all), simply use '54' instead of listing all 54 numbers.<br>
@@ -26,7 +26,7 @@ Inventory name can not be more than 32 characters.<br>
 For tab pages, %TABNAME will be replaced with 'tabName.icon_name' node in shop.yml. 
 
 ##Front page
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_front_page.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki%20imgs/headmanager_front_page.png)<br>
 **Command**: /headshop<br>
 **Permission**: headmanager.headshop<br>
 
@@ -109,7 +109,7 @@ For tab pages, %TABNAME will be replaced with 'tabName.icon_name' node in shop.y
 ***
 
 ##Purchase/Buy Page
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_purchase_page.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki%20imgs/headmanager_purchase_page.png)<br>
 **Command**: /buyhead<br>
 **Permission**: headmanager.buyhead<br>
 
@@ -154,8 +154,8 @@ Here's is example setting. <br>
 ***
 
 ## Tab Page
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_tab_page_3.png)<br>
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_tab_page_4.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki%20imgs/headmanager_tab_page_3.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki%20imgs/headmanager_tab_page_4.png)<br>
 **Command**: N/A<br>
 **Permission**: N/A<br>
 
@@ -192,7 +192,7 @@ Here's is example setting. <br>
 ***
 
 ## Tab Page
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_return_page.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki%20imgs/headmanager_return_page.png)<br>
 **Command**: /sellhead<br>
 **Permission**: headmanager.sellhead<br>
 
