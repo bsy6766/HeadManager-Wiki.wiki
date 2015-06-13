@@ -34,5 +34,16 @@ If you are ready to sell, click emerald to confirm.<br>
 HeadManager manages head drops in your server. Getting a head from killing a living entity, breaking blocks like pumpkin, crafting chests, and more...how awesome is that?<br>
 To manage head drops, you can change droprate or completely disable it on droprate.yml.<br>
 ###How to obtain heads
-For mobs like zombie, skeleton, 
-###Enchantments
+####Killing
+Kill living entity, both hostile and neutral, to get head. Well enchanted tools and weapons have high chance of dropping heads.<br>
+####Breaking
+Break various block to get heads. Some heads are only bounded to specific blocks. For instance, MHF_Pumpkin head will only drop from pumpkin block.<br>
+####Consuming
+Consuming food have chance to drop heads. Apple and Cake applies to here.<br>
+####Crafting
+Crafting chest will have chance to drop chest head. <br>
+
+###Enchantments bonus on drop
+All enchantments that affects killing and breaking have bonus to droprate. You can see the amount of bonuse for each enchantments and droprate equation in droprate.yml. <br>
+
+###
