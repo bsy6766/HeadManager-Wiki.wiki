@@ -16,6 +16,8 @@ Empty GUI inventory -> Fill filler items -> Fill border items -> Add content ite
 
 ##Item Material
 You can find item material name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
+Some items means as block. For instance, CARROT means a carrot that is planted on the ground while CARROT_ITEM means a carrot as an item in your inventory.<br>
+If the name isn't set correctly, it will spam error message so be careful on that!<Br>
 
 ##Item Color
 You can find item color name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)<br>
