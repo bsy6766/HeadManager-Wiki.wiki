@@ -5,6 +5,9 @@
 **use_skin_cache**
 
 ***
+##TL;DR
+Start your server, set 'use_skin_cache' to true on confing.yml, use /hminitcache command and wait til it's done. You will see the progression and result output on the server terminal/console.<br>
+
 ##How to initialize Cache
 First of all, go ahead and run server with HeadManager if you haven't done yet.<br>
 Then, you will have a file named **skinCache.yml** in plugins/HeadManager folder.<br>
