@@ -12,7 +12,7 @@ To use all number from 0 to 53(fill all), simply use '54' instead of listing all
 To empty, simply use '-1'. <br>
 
 ##GUI Inventory Creation Order
-Empty GUI inventory -> Fill filler items -> Fill border items -> Add content items -> Add browsing items
+Empty GUI inventory -> Fill filler items -> Fill border items -> Add Close button -> Add Version button -> Add contents(heads) -> Add browsing buttons
 
 ##Item Material
 You can find item material name [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)<br>
@@ -42,7 +42,7 @@ For tab pages, %TABNAME will be replaced with 'tab_name' node in shop.yml.
 **Type**: Border item<br>
 **Usage**: Decoration<br>
 **Available Option**: Enable/Disable, Item Change, Color Change, Position Change<br>
-`enable_border: true`<br>
+`border_icon_enable: true`<br>
 `border_icon_material: STAINED_GLASS_PANE`<br>
 `border_icon_color: BLACK`<br>
 `border_icon_indices: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 17, 18, 26, 27, 35, 36, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53`<br>
@@ -209,13 +209,7 @@ Example) Food tab icon's name will be "'tab_name.Food' + 'tab_name.postfix'", wh
 **Type**: Browsing item<br>
 **Usage**: Functional<br>
 **Available Option**: Position Change<br>
-`content_indices: Inner`<br>
-`(content_indices: All) #Preset option`<br>
-`(content_indices: 10, 12, 14, 16) #Position number option. Can be one or more.`<br>
-##### Presets
-There are 2 presets for content_indices.<br>
-Inner, as default, will fill heads inside the border boundary excluding last line of GUI inventory.(As you see on screenshot above)<br>
-All, as an option, will fill heads including border boundary, excluding last line of GUI inventory.(As you see on second screenshot above)<br>
+`content_indices: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44`<br>
 
 ####(3, 4, 5) Browsing Button
 **Type**: Browsing item<br>
