@@ -4,7 +4,7 @@
 <br>
 ##Minecraft Inventory Position Number
 Number starts from **0** and increases from **left to right** and **top to bottom**. <br>
-![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/images/headmanager_inventory_indices.png)<br>
+![](https://github.com/bsy6766/HeadManager-Wiki/blob/master/wiki-imgs/headmanager_inventory_indices.png)<br>
 There will be options to change position number for some items. <br>
 Node name that ends with '_index' will have only **one** position number and name that ends with '_indices' can have multiple numbers divided by **comma and one space character**.<br>
 To use all number from 0 to 53(fill all), simply use '54' instead of listing all 54 numbers.<br>
