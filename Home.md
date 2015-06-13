@@ -4,8 +4,7 @@
 
 I recommend you to read through all pages below. <br>
 
-####Installation Guide
-[LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Install-Instruction).
+####[Installation Guide](https://github.com/bsy6766/HeadManager-Wiki/wiki/Install-Instruction).
 
 ####Configuration
 [LINK](https://github.com/bsy6766/HeadManager-Wiki/wiki/Configurations(yml)).
