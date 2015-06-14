@@ -231,4 +231,6 @@ Plugin will use these number's to calculate price, return heads, and give back t
 `return_shop_transaction_required_icon_name: "<- Update price first"`<br>
 `%TOTALCOST will be replaced with total cost of selling head`<br>
 
+***
+
 ## How to change head names with color
