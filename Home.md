@@ -1,6 +1,6 @@
 #Welcome to the HeadManager Wiki Github repo!
 
-###Wiki's latest version: **1.4.6**
+###Wiki's latest version: **1.4.9**
 
 I recommend you to read through all pages below. <br>
 
