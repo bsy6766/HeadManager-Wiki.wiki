@@ -16,6 +16,6 @@ I recommend you to read through all pages below. <br>
 
 ####[Shop customization](https://github.com/bsy6766/HeadManager-Wiki/wiki/Shop-Customization)
 
-####[Head Drop Calculation]()
+####[Head Drop Calculation](https://github.com/bsy6766/HeadManager-Wiki/wiki/Drop-Calculation)
 
 ####[About caching](https://github.com/bsy6766/HeadManager-Wiki/wiki/Caching)
